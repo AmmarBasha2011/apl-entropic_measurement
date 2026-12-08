@@ -1,0 +1,20 @@
+{
+  "name": "entropic_measurement",
+  "package": "entropic_measurement",
+  "version": "1.0.0",
+  "title": "مكتبة entropic_measurement — مكتبة entropic_measurement للغة APL للغة APL",
+  "description": "مكتبة entropic_measurement للغة APL. كلمات عربية للغة APL تلف حزمة entropic_measurement.",
+  "entry": "entropic_measurement_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "entropic_measurement"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "entropic_measurement"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-entropic_measurement"
+}
